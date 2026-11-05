@@ -28,6 +28,7 @@ let
     "zoom"
   ];
   brews = [
+    "herdr"
     "k9s"
     "kind"
     "colima"

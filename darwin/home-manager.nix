@@ -24,7 +24,7 @@ in
   home.sessionPath = [
     "${brewPrefix}/bin"
     "${brewPrefix}/sbin"
-    "${brewPrefix}/opt/mysql-client@8.0/bin"
+    "${brewPrefix}/opt/rustup/bin"
     "${userHome}/.local/bin"
     "${userHome}/.bun/bin"
     "${userHome}/.cargo/bin"

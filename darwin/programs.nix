@@ -19,18 +19,6 @@
     enable = true;
     enableDefaultConfig = false;
     includes = [ "config.d/*" ];
-    settings."*" = {
-      ForwardAgent = true;
-      AddKeysToAgent = "no";
-      Compression = false;
-      ServerAliveInterval = 0;
-      ServerAliveCountMax = 3;
-      HashKnownHosts = false;
-      UserKnownHostsFile = "~/.ssh/known_hosts";
-      ControlMaster = "no";
-      ControlPath = "~/.ssh/master-%r@%n:%p";
-      ControlPersist = "no";
-    };
   };
   programs.zsh = import ./zsh.nix { inherit hostname brewPrefix userHome; };
   programs.bash = {
