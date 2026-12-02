@@ -6,7 +6,7 @@ let
     "balenaetcher"
     "bitwarden"
     "brave-browser"
-    "cursor"
+    "grok-build-app"
     "figma"
     "firefox"
     "ghostty"

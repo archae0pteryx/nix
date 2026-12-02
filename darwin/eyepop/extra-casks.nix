@@ -15,4 +15,5 @@
     "telegram"
     "zed"
     "vercel"
+    "sentry-cli"
 ]
