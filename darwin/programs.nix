@@ -7,8 +7,6 @@
     enableBashIntegration = true;
   };
 
-  # git config lives in ~/.dotfiles (git package), including the gh
-  # credential helper.
   programs.gh = {
     enable = true;
     settings.git_protocol = "ssh";
@@ -19,6 +17,7 @@
     enable = true;
     enableDefaultConfig = false;
     includes = [ "config.d/*" ];
+    settings."*".ForwardAgent = true;
   };
   programs.zsh = import ./zsh.nix { inherit hostname brewPrefix userHome; };
   programs.bash = {
@@ -27,9 +26,6 @@
       [ -f "$HOME/.config/env_exports" ] && source "$HOME/.config/env_exports"
       export NVM_DIR="$HOME/.nvm"
       if [ -s "${brewPrefix}/opt/nvm/nvm.sh" ]; then
-        # Home Manager can prepend Homebrew ahead of inherited NVM paths in
-        # nested shells. nvm reuses existing NVM paths in-place, so clear stale
-        # entries first and then put the default version at the front.
         \. "${brewPrefix}/opt/nvm/nvm.sh" --no-use
         nvm deactivate --silent >/dev/null 2>&1 || true
         nvm use --silent default >/dev/null 2>&1 || true

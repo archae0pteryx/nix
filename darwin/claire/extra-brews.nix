@@ -6,7 +6,6 @@
     "libpq"
     "libyaml"
     "mysql-client"
-    # "nvm"
     "postgresql@14"
     "watchman"
     "wget"

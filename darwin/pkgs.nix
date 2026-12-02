@@ -3,7 +3,6 @@ let
   extraPkgs = import ./${hostname}/extra-pkgs.nix { inherit pkgs; };
 in {
   home.packages = [
-    # (pkgs.nerdfonts.override { fonts = [ "FiraCode" ]; })
     pkgs.devbox
     pkgs.dnsutils
     pkgs.docker

@@ -8,12 +8,12 @@ tasks:
   rebuild:eyepop:
     desc: Rebuild darwin configuration for eyepop
     cmds:
-      - darwin-rebuild switch --flake {{.NIX_CONFIG_DIR}}/darwin#eyepop
+      - sudo darwin-rebuild switch --flake {{.NIX_CONFIG_DIR}}/darwin#eyepop
 
   rebuild:claire:
     desc: Rebuild darwin configuration for claire
     cmds:
-      - darwin-rebuild switch --flake {{.NIX_CONFIG_DIR}}/darwin#claire
+      - sudo darwin-rebuild switch --flake {{.NIX_CONFIG_DIR}}/darwin#claire
 
   # Darwin checks
   check:darwin:

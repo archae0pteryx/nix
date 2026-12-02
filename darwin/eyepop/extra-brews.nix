@@ -32,5 +32,4 @@
     "wget"
     "whisper.cpp"
     "yt-dlp"
-#   "blackhole-2ch"
 ]

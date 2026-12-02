@@ -1,10 +1,6 @@
 { hostname, ... }: {
   stateVersion = 4;
   defaults = {
-    # universalaccess = {
-    #   reduceMotion = true;
-    #   reduceTransparency = true;
-    # };
     NSGlobalDomain = {
       AppleInterfaceStyle = "Dark";
       AppleShowAllExtensions = true;
@@ -28,11 +24,6 @@
       autohide = true;
       autohide-delay = 0.0;
       expose-animation-duration = 0.0;
-      # expose-group-by-app = false; # GONE...
-      # launchanim = false;
-      # mru-spaces = false;
-      # persistent-apps = {};
-      # persistent-others = {};
       tilesize = 40;
       showhidden = true;
       static-only = true;
@@ -46,7 +37,6 @@
       FXRemoveOldTrashItems = true;
       NewWindowTarget = "Home";
       QuitMenuItem = true;
-      # NewWindowTargetPath = "file:///Users/foo/long%20cat%20pics";
       ShowExternalHardDrivesOnDesktop = true;
       ShowHardDrivesOnDesktop = true;
       ShowMountedServersOnDesktop = true;
@@ -55,7 +45,6 @@
       ShowStatusBar = true;
       _FXShowPosixPathInTitle = true;
       _FXSortFoldersFirst = false;
-      # _FXSortFoldersFirstOnDesktop = true;
     };
     loginwindow = {
       GuestEnabled = false;

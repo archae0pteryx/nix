@@ -1,6 +1,5 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 format = """
-$os\
 $username\
 $hostname\
 $directory\
@@ -8,9 +7,10 @@ $git_branch\
 $git_status\
 $nodejs\
 $rust\
+$golang\
+$python\
 $docker_context\
-$cmd_duration\
-$fill
+$cmd_duration
 > 
 """
 right_format = """
@@ -19,9 +19,6 @@ $kubernetes\
 """
 
 palette = 'gruvbox_dark'
-
-[fill]
-symbol = ''
 
 [palettes.gruvbox_dark]
 color_fg0 = '#fbf1c7'
@@ -57,21 +54,20 @@ style = "bg:yellow fg:red"
 format = '@[$hostname]($style)'
 disabled = false
 ssh_only = true
-ssh_symbol = "🛜"
 
 [python]
 style = "dimmed yellow"
-format = '[$virtualenv]($style)'
+format = '([ $virtualenv ]($style))'
 
 [kubernetes]
 disabled = false
-symbol = '⚓︎'
+symbol = '⚓ '
 style = "bg:white fg:blue"
 format = '[$symbol](white)[$context]($style) [$namespace](bg:blue fg:white)'
 contexts = [
     { context_pattern = "^kind.*", style = "dimmed white", symbol = "💻 " },
-    { context_pattern = "^staging.*", style = "bg:white fg:blue", symbol = "⚓️ " },
-    { context_pattern = "^prod.*", style = "bg:red fg:white", symbol = "⚡️ " },
+    { context_pattern = ".*staging.*", style = "bg:white fg:blue", symbol = "⚓ " },
+    { context_pattern = ".*prod.*", style = "bg:red fg:white", symbol = "⚡ " },
 ]
 
 [nix_shell]
@@ -85,13 +81,13 @@ format = '[ $symbol $context ]($style)'
 
 [git_branch]
 symbol = ""
-style = "dimmest white"
+style = "dimmed white"
 format = '[ $symbol $branch ]($style)'
 
 [git_status]
 style = "dimmed white"
 format = '[$all_status $ahead_behind ]($style)'
-ahead = '✈️'
+ahead = '⇡'
 modified = "💩"
 up_to_date = "🌈"
 stashed = ""
@@ -110,12 +106,6 @@ format = '[ $symbol ($version) ]($style)'
 symbol = ""
 format = '[ $symbol ($version) ]($style)'
 
-[time]
-disabled = true
-time_format = "%R"             # Hour:Minute Format
-style = "bg:#33658A"
-format = '[ ♥ $time ]($style)'
-
 [cmd_duration]
 disabled = false
-format = '[$duration]($style)'
+format = '[ $duration ]($style)'

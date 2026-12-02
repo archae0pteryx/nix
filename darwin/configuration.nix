@@ -12,7 +12,6 @@ let
   combinedHomeManager = lib.recursiveUpdate homeManager extraHomeManager;
 in {
  
-#  ids.uids = import ./${hostname}/nixbld.nix;
   ids.gids.nixbld = 350;
 
   nix.package = pkgs.nix;
