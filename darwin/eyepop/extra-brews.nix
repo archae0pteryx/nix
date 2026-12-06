@@ -10,7 +10,7 @@
     "diesel"
     "golangci-lint"
     "gstreamer"
-    "facebook/fb/idb-companion"
+    "meta/fb/idb-companion"
     "kustomize"
     "libyaml"
     "mobile-dev-inc/tap/maestro"

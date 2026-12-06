@@ -1,6 +1,10 @@
 { userHome, hostname, pkgs, brewPrefix, ... }: {
   programs.home-manager.enable = true;
   programs.ripgrep.enable = true;
+  programs.fzf = {
+    enable = true;
+    enableZshIntegration = true;
+  };
   programs.starship = {
     enable = true;
     enableZshIntegration = true;

@@ -48,7 +48,7 @@ in {
   enable = true;
   taps = [
     "oven-sh/bun"
-    "facebook/fb"
+    "meta/fb"
     "mobile-dev-inc/tap"
   ];
   brews = mergedBrews;

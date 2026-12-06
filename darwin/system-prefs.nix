@@ -57,10 +57,6 @@
       location = "~/Desktop";
       type = "png";
     };
-    smb = {
-      NetBIOSName = "${hostname}";
-      ServerDescription = "${hostname}";
-    };
 
     trackpad = {
       Clicking = true;

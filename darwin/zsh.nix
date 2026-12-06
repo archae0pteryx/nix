@@ -11,6 +11,9 @@ in {
   antidote.enable = true;
   antidote.plugins = [ "agkozak/zsh-z" ];
   syntaxHighlighting.enable = true;
+  profileExtra = ''
+    case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
+  '';
   initContent = extraEnv + ''
     [ -s "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
     eval "$(brew shellenv)"
@@ -22,7 +25,6 @@ in {
       nvm use --silent default >/dev/null 2>&1 || true
     fi
     [ -s "${brewPrefix}/opt/nvm/etc/bash_completion.d/nvm" ] && \. "${brewPrefix}/opt/nvm/etc/bash_completion.d/nvm"
-    command -v fzf &>/dev/null && source <(fzf --zsh)
     command -v gh &>/dev/null && source <(gh completion -s zsh)
     command -v kubectl &>/dev/null && source <(kubectl completion zsh)
     command -v docker &>/dev/null && source <(docker completion zsh)
@@ -31,7 +33,6 @@ in {
 
     bindkey '^F' end-of-line
     bindkey '^A' beginning-of-line
-    bindkey '^R' history-incremental-search-backward
     bindkey '^P' autosuggest-up
     bindkey '^N' autosuggest-down
     bindkey '^W' backward-kill-word

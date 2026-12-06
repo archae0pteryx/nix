@@ -8,7 +8,6 @@ in {
     pkgs.docker
     pkgs.ffmpeg
     pkgs.fd
-    pkgs.fzf
     pkgs.git
     pkgs.delta
     pkgs.tmux

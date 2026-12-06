@@ -4,6 +4,10 @@ let
 in {
   home-manager.enable = true;
   gpg.enable = true;
+  fzf = {
+    enable = true;
+    enableZshIntegration = true;
+  };
   ssh = {
     enable = true;
     forwardAgent = true;

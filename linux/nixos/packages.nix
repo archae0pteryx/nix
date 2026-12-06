@@ -22,7 +22,6 @@ in [
     pkgs.fishPlugins.fzf-fish
     pkgs.fishPlugins.z
     pkgs.font-manager
-    pkgs.fzf
     pkgs.gcc
     pkgs.gdb
     pkgs.gnome-calculator
